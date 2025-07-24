@@ -1,7 +1,16 @@
-## Welcome to the youtube wiki!
-youtube代替さいとです
+## wiki!
+youtube代替さいとです 
+
+siawaseok3のアカウントで作らなかったのはいろんなデプロイサービスでsiawaseok3のアカウントのリポジトリ全部シャドBANみたいなことされたからです。
+
+直してほしかったり修正してほしいことがあったらissuesするか[https://line.me/ti/g2/vCj1dWEoRZTALbC0n1w53si3-KJ8OTXnfjV6aw?utm_source=invitation&utm_medium=link_copy&utm_campaign=default](https://line.me/ti/g2/vCj1dWEoRZTALbC0n1w53si3-KJ8OTXnfjV6aw?utm_source=invitation&utm_medium=link_copy&utm_campaign=default)ここのオーナーメンションしてください。
+
+これは基本的にyoutubi.jsつかって動いてます。
+
+そしてyoutubeに「ログインしてボットではないことを証明してください」って言われるの前提にしています。
 
 ## 構成
+```
 .
 ├── README.md
 ├── client
@@ -41,3 +50,4 @@ youtube代替さいとです
     │   ├── suggest.js
     │   └── video.js
     └── yt-img.js
+```
